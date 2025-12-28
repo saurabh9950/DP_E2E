@@ -35,7 +35,7 @@ The project follows these key steps:
 - **Output**: The model predicts whether the person is likely to have diabetes (Yes/No).
 
 ### Web Application
-- **Framework**: Flask
+- **Framework**: FastApi
 - **Deployment**: Hosted on Heroku for easy access.
 - **Functionality**: 
   - The user provides health-related data via a form.
@@ -45,7 +45,7 @@ The project follows these key steps:
 
 ### Prerequisites
 - Python 3.x
-- Flask
+- FastApi
 - scikit-learn
 - Pandas
 - Heroku CLI (for deployment)
